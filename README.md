@@ -1,6 +1,6 @@
 # IndiaSkills Cloud Computing: National-Level Training Portfolio
 
-This repository documents my implementation of the Official National 2024 Sample Test Projects for the IndiaSkills Cloud Computing competition. I use these modules to train for high-pressure, enterprise-grade cloud architecting under strict 4.5 to 6-hour time constraints per day.
+This repository documents my implementation of the Official National 2022 Sample Test Projects for the IndiaSkills Cloud Computing competition. I use these modules to train for high-pressure, enterprise-grade cloud architecting under strict 4.5 to 6-hour time constraints per day.
 
 ## Day 1: Serverless API & NoSQL Modeling
 
