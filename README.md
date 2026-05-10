@@ -48,7 +48,7 @@ This repository documents my implementation of the Official National 2022 Sample
 - **Data Automation:** Built a solution to automatically sync ecological image sets from S3 to the corresponding EFS directories.
 
 ## Competitive Achievements
-
-- **State Gold Medalist:** 1st Place in Uttarakhand IndiaSkills (Cloud Computing).
-- **Regional Finalist:** Currently competing at the Regional level using these National Test Projects for advanced training.
+- **National Medallion of Excellence:**  5th Place in National IndiaSkills Competition (Cloud Computing).
+- **North Regional Gold Medalist:**  1st Place in North Regional IndiaSkills Competition (Cloud Computing).
+- **State Gold Medalist:** 1st Place in Uttarakhand State IndiaSkills Competition (Cloud Computing).
 - **AWS Jam Mastermind Elite:** Recognized for solving complex infrastructure challenges under pressure.
